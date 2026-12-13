@@ -4,7 +4,7 @@ This repository publishes the model and tokenizer catalog used by the TokEvals
 project. It is **not** the `tokevals` Python package and does not provide the
 Explorer application or its hosted-provider Worker.
 
-The first catalog snapshot, `0.1.0`, records 112 model entries and 35 tokenizer
+The current catalog snapshot, `0.2.0`, records 148 model entries and 37 tokenizer
 integrations. A local row points to a pinned tokenizer definition; an API row
 describes a provider's count or breakdown capability. A catalog entry is a
 source-and-capability claim, **not** a measurement of quality, latency, energy,
